@@ -286,33 +286,28 @@ export const projects: Project[] = [
     metrics: [{ label: { en: "Energy gain vs fixed", uz: "Qo‘zg‘almasga nisbatan o‘sish" }, value: "22–28%" }],
   },
   {
-    slug: "rsef",
-    group: "community",
+    slug: "salesagent",
+    group: "products",
     year: "2026",
     status: "live",
-    image: "/images/projects/rsef.uz.jpg",
-    stack: ["React 19", "TypeScript", "Vite", "Tailwind 4", "i18next", "Supabase", "Vercel"],
-    links: { live: "https://rsef.uz" },
-    title: { en: "RSEF: platform for Central Asia's first large student research fair", uz: "RSEF: Markaziy Osiyodagi ilk yirik talabalar ilmiy ko‘rgazmasi platformasi" },
+    image: "/images/projects/salesagent.enkd.uz.jpg",
+    imageNote: { en: "Sample data on the public page", uz: "Ochiq sahifadagi ma’lumotlar namuna" },
+    stack: ["Python", "FastAPI", "Claude API", "Smartup", "Telegram", "Android", "Docker"],
+    links: { live: "https://salesagent.enkd.uz" },
+    title: { en: "Sotuv agenti: AI supervisor for a retail sales team", uz: "Sotuv agenti: savdo jamoasi uchun AI nazoratchi" },
     summary: {
-      en: "CTO of rsef.uz. Trilingual (UZ/RU/EN) site with accounts, online applications with file uploads, news and results, and an admin panel for reviewing submissions.",
-      uz: "rsef.uz texnik direktori. Uch tilli (UZ/RU/EN) sayt: hisoblar, fayl yuklash bilan onlayn arizalar, yangiliklar va natijalar, hamda arizalarni ko‘rib chiqish uchun admin panel.",
+      en: "Our own replacement for Bitrix24 and Metasell: leads, calls and plans in one system that grades every sales call and at 09:00 sends the manager one Telegram message naming the sellers who need help.",
+      uz: "Bitrix24 va Metasell o‘rniga o‘zimizning tizim: lidlar, qo‘ng‘iroqlar va reja bitta joyda. Har bir sotuv qo‘ng‘irog‘ini baholaydi va soat 09:00 da menejerga kimga yordam kerakligini bitta Telegram xabarda yozadi.",
     },
     built: [
-      { en: "Locale-prefixed routes with every string kept in sync across three locale files.", uz: "Til prefiksli marshrutlar, har bir matn uchta til faylida sinxron saqlanadi." },
-      { en: "Supabase Auth, Postgres and Storage for profiles, submissions and uploaded files. Access control in row-level-security policies, not in the client; an admin flag unlocks the review panel.", uz: "Profil, ariza va yuklangan fayllar uchun Supabase Auth, Postgres va Storage. Kirish nazorati mijozda emas, qator darajasidagi xavfsizlik siyosatlarida; admin belgisi ko‘rib chiqish panelini ochadi." },
-      { en: "Admin panel for reviewing submissions and publishing news and results without a developer in the loop.", uz: "Dasturchisiz arizalarni ko‘rib chiqish, yangilik va natijalarni e’lon qilish uchun admin panel." },
-      { en: "Schema kept as one SQL file so a fresh Supabase project stands up in one query.", uz: "Sxema bitta SQL faylda, yangi Supabase loyihasi bitta so‘rov bilan tiklanadi." },
+      { en: "Lead discipline: response time counted in working hours only, whether the customer was reached, untouched leads, and deals closed after a one-minute call.", uz: "Lidlar intizomi: javob vaqti faqat ish soatlarida hisoblanadi, mijozga yetib borildimi, tegilmagan lidlar va bir daqiqalik suhbatdan keyin yopilgan bitimlar." },
+      { en: "Call grading: recordings are transcribed and scored by Claude against the company’s own sales standard, with advice quoted from the seller’s own words.", uz: "Qo‘ng‘iroqlarni baholash: yozuvlar matnga aylanadi va Claude kompaniyaning o‘z sotuv standarti bo‘yicha baholaydi, maslahat sotuvchining o‘z so‘zlari misolida beriladi." },
+      { en: "Plan vs fact from Smartup every 30 minutes, with the daily amount each seller still needs to close the month.", uz: "Smartup’dan har 30 daqiqada reja va fakt: har bir sotuvchi oy oxirigacha kuniga qancha sotishi kerakligi." },
+      { en: "Seller side on the web and an Android app: GPS check-in at the store, daily reports and a chat with the assistant, in Uzbek and Russian.", uz: "Sotuvchilar uchun veb va Android ilova: do‘konda GPS bilan check-in, kunlik hisobot va yordamchi bilan chat, o‘zbek va rus tillarida." },
     ],
     outcomes: [
-      { en: "Live for the RSEF 2026 cycle: applications, review and published results.", uz: "RSEF 2026 mavsumi uchun ishladi: arizalar, ko‘rib chiqish va e’lon qilingan natijalar." },
-      { en: "Participants from five countries applied through the platform.", uz: "Besh davlatdan ishtirokchilar platforma orqali ariza topshirdi." },
-    ],
-    metrics: [
-      { label: { en: "Countries", uz: "Davlatlar" }, value: "5" },
-      { label: { en: "Applications", uz: "Arizalar" }, value: "47" },
-      { label: { en: "Finalists", uz: "Finalchilar" }, value: "18" },
-      { label: { en: "Categories", uz: "Yo‘nalishlar" }, value: "12" },
+      { en: "The manager reads one message instead of reports: who to call is already written down.", uz: "Menejer hisobot o‘rniga bitta xabar o‘qiydi: kimga qo‘ng‘iroq qilish kerakligi yozib qo‘yilgan." },
+      { en: "Data stays on the company’s own server, and each seller sees only their own results.", uz: "Ma’lumotlar kompaniyaning o‘z serverida turadi, har bir sotuvchi faqat o‘z natijalarini ko‘radi." },
     ],
   },
   {
@@ -348,7 +343,7 @@ export const projects: Project[] = [
   },
 ];
 
-const featuredOrder = ["f1-telemetry-console", "hunar", "rsef", "mubl"];
+const featuredOrder = ["f1-telemetry-console", "hunar", "salesagent", "mubl"];
 export const featuredProjects = featuredOrder.map((slug) => projects.find((p) => p.slug === slug)!);
 // "2026 –" reads as an open range: append "now" so the dash isn't left dangling.
 export const yearLabel = (p: Project, locale: Locale) => (p.year?.endsWith("–") ? `${p.year} ${present[locale]}` : p.year);

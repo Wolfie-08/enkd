@@ -25,7 +25,7 @@ Contact: https://www.enkd.uz/contact · diyorbek@enkd.uz · Telegram https://t.m
 - https://www.enkd.uz/experience/osonqur — Construction management system.
 - https://www.enkd.uz/experience/cansat-dashboard — Live telemetry dashboard for a CanSat mission (Python, InfluxDB, Grafana).
 - https://www.enkd.uz/experience/solar-tracker — Two-axis Arduino solar tracker, 22–28% more daily energy than fixed.
-- https://www.enkd.uz/experience/rsef — Trilingual platform for Central Asia's first large student research fair (CTO).
+- https://www.enkd.uz/experience/salesagent — Sotuv agenti: AI supervisor for a retail sales team (replaces Bitrix24 and Metasell: leads, call grading, Smartup plans, Telegram reports).
 - https://www.enkd.uz/experience/mubl — Engineering club site and six-week STEM bootcamp (co-organizer).
 
 ## Pages
